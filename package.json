@@ -1,0 +1,26 @@
+{
+  "name": "dsci320-dashboard",
+  "version": "1.0.0",
+  "description": "Beautiful dashboard showcasing front-end development and visualization design",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "vega": "^5.24.0",
+    "vega-lite": "^5.2.0",
+    "vega-embed": "^6.23.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+  }
+}
+
